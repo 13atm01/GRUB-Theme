@@ -383,13 +383,13 @@
     <img src="https://count.getloli.com/get/@GRUB-Theme.github?theme=rule34" title="🇮🇩 Thanks a lot for supporting me 🙂" alt="13atm01" align="right">
 </a>
 
-- I would be glad if you give star in this repo and if many like it, maybe I will make another version
+- I would be glad if you give star in this repo
 - DDLC, Touhou Project, and Vocaloid version made by my friend [Juan Angeles Hernandez](https://github.com/JohnKun136NVCP), I'm just giving suggestions and improving it a bit
 - Version of VTuber Kobo Kanaeru made by my friend [Abu Mushonnip](https://github.com/mushonnip), And version of VTuber Airani Iofifteen made by my friend [Japar Sidik](https://github.com/Jersk41)
 - Because Touhou Project games do not have official websites, so we only include the website link of the game variant for copyright
 - If you want to see an HD pict just click on the image, it will redirect to the [DeviantArt](https://www.deviantart.com/) website
-- New version is Lycoris Recoil version from the anime Lycoris Recoil
 - If you're using Kali Linux and the theme you installed not working, please see this [Issues](https://github.com/13atm01/GRUB-Theme/issues/20) to solve it
+- I also created an [SDDM theme](https://github.com/13atm01/SDDM-Theme), maybe you’d be interested to contributing
 
 <p align="center">
   <a href="#-contents"><kbd> <br> Back to Top <br> </kbd></a>
