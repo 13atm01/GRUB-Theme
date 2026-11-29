@@ -339,6 +339,7 @@
 - [Family Renders](https://www.familyrenders.com/)
 - [Fandom Website](https://www.fandom.com/)
 - [CuteCafe](https://cutecafe.art/)
+- [HTML Color Codes](https://htmlcolorcodes.com/)
 
 ### My Friend Chen Si Jing(a.k.a.星月なるこ)
 
@@ -389,6 +390,7 @@
 - Because Touhou Project games do not have official websites, so we only include the website link of the game variant for copyright
 - If you want to see an HD pict just click on the image, it will redirect to the [DeviantArt](https://www.deviantart.com/) website
 - If you're using Kali Linux and the theme you installed not working, please see this [Issues](https://github.com/13atm01/GRUB-Theme/issues/20) to solve it
+- There is one copyright whose source website is no longer active ["Family Renders"](https://www.familyrenders.com/), I won't remove that copyright because I used to look for render pictures on that website
 - I also created an [SDDM theme](https://github.com/13atm01/SDDM-Theme), maybe you’d be interested to contributing
 
 <p align="center">
